@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "cdccd22ceea5ba768cf1fa4702f9a12c1c849e9d0c14b98b07002c55688debad",
-      "source": {
-        "revision": "c289ad1dd0fc02ef01f24ef3262fd3256792893d",
-        "path": "README.md",
-        "sha256": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a",
-        "authors": [
-          "Joseph O’Rourke"
-        ],
-        "locator": "Problem 61, Statement, unrestricted interpretation",
-        "prior_credit": "Joseph O’Rourke’s TOPP entry omits the general position hypothesis. This direct construction illustrates the collinear case in Figure 9 of Sottile and Theobald."
-      },
       "reading": {
         "en": {
           "statement": "For every $n\\ge4$ there are $n$ pairwise disjoint closed unit balls in three-space and a real-indexed family of distinct lines, each tangent to exactly four balls and disjoint from all others.",
@@ -35,7 +23,43 @@
           "title": "未要求一般位置时可有连续统多条自由公切线",
           "value": "题库题面未写有限性假设，仅用四个共线球心就可以产生无穷多条答案。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Tangency requires a singleton intersection with a closed ball. A secant has more than one point. Each of the remaining closed balls must be entirely missed.",
+        "correspondence": {
+          "conclusion": "The question as printed omits the finiteness hypothesis. Four collinear centers already allow infinitely many answers.",
+          "correspondence": "A vertical line at any unit horizontal displacement from the axis touches four balls centered at successive heights three apart. Additional centers shifted four units sideways are missed. Stereographic parametrization gives a real-indexed injection. Place the first four centers at (0,0,3i) for i from zero to three, and the rest at (4,0,3i). The vertical line through ((1-t²)/(1+t²),2t/(1+t²),0) works for every real t. The ratio of the second coordinate to one plus the first recovers t.",
+          "definitions": "The range of an affine parametrization with a nonzero direction is a line. Set equality identifies different origins and both directions. Squared Euclidean distance defines the closed unit ball.",
+          "hypotheses": "A free tangent is an unoriented affine line in real three-space meeting four distinct closed unit balls in one point each and missing all remaining balls. There is no general position assumption.",
+          "reviewer": "site-review-uoU3sus81PQGukC_U9mpdQiZ1oq4tIkD6LFHEJ_K3tw",
+          "scope": "This consequence of the literal wording explains the need for the extra hypotheses in the finite counting problem. It makes no claim about isolated tangents.",
+          "source_statement": "For every $n\\ge4$ there are $n$ pairwise disjoint closed unit balls in three-space and a real-indexed family of distinct lines, each tangent to exactly four balls and disjoint from all others."
+        },
+        "dependencies": "Finite subsets of indices, affine parametrization, finite set cardinality and real arithmetic.",
+        "domains": "Distinct centers indexed by a finite type, triples of real coordinates, and lines as sets of points.",
+        "evidence": {
+          "audit_sha256": "a7908df0940f2ee173d48617402efbd5360eb2aaffb9ca9f6bd2f8b86bf11e26",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ff7a77fd8c4e3969d2814be86f2156d4374bb98cbd1641efb57021722c06afb5"
+        },
+        "nonvacuity": "Four balls with collinear centers separated by three units are pairwise disjoint and have infinitely many common tangents.",
+        "preparer": "site-publication-c289ad1dd0fc02ef01f24ef3262fd3256792893d",
+        "reviewer": "site-review-uoU3sus81PQGukC_U9mpdQiZ1oq4tIkD6LFHEJ_K3tw",
+        "source_sha256": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a",
+        "target_digest": "cdccd22ceea5ba768cf1fa4702f9a12c1c849e9d0c14b98b07002c55688debad"
+      },
+      "source": {
+        "authors": [
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 61, Statement, unrestricted interpretation",
+        "path": "README.md",
+        "prior_credit": "Joseph O’Rourke’s TOPP entry omits the general position hypothesis. This direct construction illustrates the collinear case in Figure 9 of Sottile and Theobald.",
+        "revision": "c289ad1dd0fc02ef01f24ef3262fd3256792893d",
+        "sha256": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a"
+      },
+      "state": "ready",
+      "target_digest": "cdccd22ceea5ba768cf1fa4702f9a12c1c849e9d0c14b98b07002c55688debad"
     }
   }
 }
