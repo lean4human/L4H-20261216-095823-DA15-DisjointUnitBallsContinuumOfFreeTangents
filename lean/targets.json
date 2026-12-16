@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-095823-DA15-DisjointUnitBallsContinuumOfFreeTangents",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "cdccd22ceea5ba768cf1fa4702f9a12c1c849e9d0c14b98b07002c55688debad",
+      "source": {
+        "revision": "c289ad1dd0fc02ef01f24ef3262fd3256792893d",
+        "path": "README.md",
+        "sha256": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a",
+        "authors": [
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 61, Statement, unrestricted interpretation",
+        "prior_credit": "Joseph O’Rourke’s TOPP entry omits the general position hypothesis. This direct construction illustrates the collinear case in Figure 9 of Sottile and Theobald."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n\\ge4$ there are $n$ pairwise disjoint closed unit balls in three-space and a real-indexed family of distinct lines, each tangent to exactly four balls and disjoint from all others.",
+          "title": "Continuum many free tangents without general position",
+          "value": "The question as printed omits the finiteness hypothesis. Four collinear centers already allow infinitely many answers."
+        },
+        "zh": {
+          "statement": "对任意 $n\\ge4$，三维空间中存在 $n$ 个两两不交的闭单位球和一族由实数索引的互异直线，每条都与其中四球相切并避开其余各球。",
+          "title": "未要求一般位置时可有连续统多条自由公切线",
+          "value": "题库题面未写有限性假设，仅用四个共线球心就可以产生无穷多条答案。"
+        }
+      }
+    }
+  }
 }
