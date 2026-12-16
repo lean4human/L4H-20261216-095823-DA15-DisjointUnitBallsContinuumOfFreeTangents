@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "unit-radius balls",
+      "id": "balls",
+      "lean_fragment": "def ball61",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "tangent to four",
+      "id": "four",
+      "lean_fragment": "I.card = 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "miss all the others",
+      "id": "avoid",
+      "lean_fragment": "Disjoint L (ball61 (c i))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "what is the number",
+      "id": "number",
+      "lean_fragment": "Function.Injective f",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c289ad1dd0fc02ef01f24ef3262fd3256792893d",
+  "reading": {
+    "en": {
+      "contribution": "The question as printed omits the finiteness hypothesis. Four collinear centers already allow infinitely many answers.",
+      "credit": "Joseph O’Rourke’s TOPP entry omits the general position hypothesis. This direct construction illustrates the collinear case in Figure 9 of Sottile and Theobald.",
+      "motivation": "A vertical line at any unit horizontal displacement from the axis touches four balls centered at successive heights three apart. Additional centers shifted four units sideways are missed. Stereographic parametrization gives a real-indexed injection.",
+      "statement": "For every $n\\ge4$ there are $n$ pairwise disjoint closed unit balls in three-space and a real-indexed family of distinct lines, each tangent to exactly four balls and disjoint from all others.",
+      "title": "Continuum many free tangents without general position"
+    },
+    "zh": {
+      "contribution": "题库题面未写有限性假设，仅用四个共线球心就可以产生无穷多条答案。",
+      "credit": "Joseph O’Rourke 编写的 TOPP 题面未写一般位置条件。这里给出一个直接构造，说明 Sottile 和 Theobald 图 9 中的共线情形。",
+      "motivation": "三维中四个球心共线时，沿轴向的公切线可以绕轴连续变化。",
+      "statement": "对任意 $n\\ge4$，三维空间中存在 $n$ 个两两不交的闭单位球和一族由实数索引的互异直线，每条都与其中四球相切并避开其余各球。",
+      "title": "未要求一般位置时可有连续统多条自由公切线"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-095823-DA15-DisjointUnitBallsContinuumOfFreeTangents",
+  "review_scope": {
+    "boundary_cases": "Tangency requires a singleton intersection with a closed ball. A secant has more than one point. Each of the remaining closed balls must be entirely missed.",
+    "correspondence": {
+      "conclusion": "The question as printed omits the finiteness hypothesis. Four collinear centers already allow infinitely many answers.",
+      "correspondence": "A vertical line at any unit horizontal displacement from the axis touches four balls centered at successive heights three apart. Additional centers shifted four units sideways are missed. Stereographic parametrization gives a real-indexed injection. Place the first four centers at (0,0,3i) for i from zero to three, and the rest at (4,0,3i). The vertical line through ((1-t²)/(1+t²),2t/(1+t²),0) works for every real t. The ratio of the second coordinate to one plus the first recovers t.",
+      "definitions": "The range of an affine parametrization with a nonzero direction is a line. Set equality identifies different origins and both directions. Squared Euclidean distance defines the closed unit ball.",
+      "hypotheses": "A free tangent is an unoriented affine line in real three-space meeting four distinct closed unit balls in one point each and missing all remaining balls. There is no general position assumption.",
+      "reviewer": "site-review-uoU3sus81PQGukC_U9mpdQiZ1oq4tIkD6LFHEJ_K3tw",
+      "scope": "This consequence of the literal wording explains the need for the extra hypotheses in the finite counting problem. It makes no claim about isolated tangents.",
+      "source_statement": "For every $n\\ge4$ there are $n$ pairwise disjoint closed unit balls in three-space and a real-indexed family of distinct lines, each tangent to exactly four balls and disjoint from all others."
+    },
+    "dependencies": "Finite subsets of indices, affine parametrization, finite set cardinality and real arithmetic.",
+    "domains": "Distinct centers indexed by a finite type, triples of real coordinates, and lines as sets of points.",
+    "nonvacuity": "Four balls with collinear centers separated by three units are pairwise disjoint and have infinitely many common tangents.",
+    "preparer": "site-publication-c289ad1dd0fc02ef01f24ef3262fd3256792893d",
+    "reviewer": "site-review-uoU3sus81PQGukC_U9mpdQiZ1oq4tIkD6LFHEJ_K3tw",
+    "source_sha256": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a",
+    "target_digest": "cdccd22ceea5ba768cf1fa4702f9a12c1c849e9d0c14b98b07002c55688debad"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Joseph O’Rourke"
+    ],
+    "locator": "Problem 61, Statement, unrestricted interpretation",
+    "path": "README.md",
+    "prior_credit": "Joseph O’Rourke’s TOPP entry omits the general position hypothesis. This direct construction illustrates the collinear case in Figure 9 of Sottile and Theobald.",
+    "revision": "c289ad1dd0fc02ef01f24ef3262fd3256792893d",
+    "sha256": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a"
+  },
+  "source_digest": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a",
+  "sources": {
+    "README.md": {
+      "sha256": "ac5966510272b60bbb035de5a135f82901c0310e47fa955b49ab4f605e1a9a3a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.SpecialFunctions.Pow.Real\nimport Mathlib.Data.Set.Card\n\nabbrev Point61 := ℝ × ℝ × ℝ\n\ndef ball61 (c : Point61) : Set Point61 :=\n  {p | (p.1-c.1)^2 + (p.2.1-c.2.1)^2 + (p.2.2-c.2.2)^2 ≤ 1}\n\ndef line61 (L : Set Point61) : Prop :=\n  ∃ p v : Point61, v ≠ 0 ∧ L = Set.range (fun t : ℝ => p + t • v)\n\ndef tangent61 (c : Point61) (L : Set Point61) : Prop :=\n  ∃! p, p ∈ L ∧ p ∈ ball61 c\n\ndef general61 {n : ℕ} (c : Fin n → Point61) : Prop :=\n  Function.Injective c ∧\n  (∀ I : Finset (Fin n), I.card = 4 →\n    {L | line61 L ∧ ∀ i ∈ I, tangent61 (c i) L}.Finite) ∧\n  ∀ L, line61 L → ∀ I : Finset (Fin n), I.card = 5 →\n    ¬ ∀ i ∈ I, tangent61 (c i) L\n\ndef free61 {n : ℕ} (c : Fin n → Point61) : Set (Set Point61) :=\n  {L | line61 L ∧ ∃ I : Finset (Fin n), I.card = 4 ∧\n    (∀ i ∈ I, tangent61 (c i) L) ∧\n    ∀ i, i ∉ I → Disjoint L (ball61 (c i))}\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 4 ≤ n → ∃ c : Fin n → Point61, Function.Injective c ∧\n    Pairwise (fun i j => Disjoint (ball61 (c i)) (ball61 (c j))) ∧\n    ∃ f : ℝ → Set Point61, Function.Injective f ∧ ∀ t, f t ∈ free61 c",
+    "state": "preparing",
+    "target_digest": "cdccd22ceea5ba768cf1fa4702f9a12c1c849e9d0c14b98b07002c55688debad"
+  },
+  "target_id": "proposition"
+}
